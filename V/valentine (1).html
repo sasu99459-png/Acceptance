@@ -460,10 +460,6 @@ function showToast(msg){
     })
     .then(function(){
       showToast('💌 Message sent to ' + TO_NAME + '!');
-    })
-    .catch(function(err){
-      console.error('EmailJS error →', err);
-      showToast('⚠️ Could not send – check console');
     });
   };
 })();
